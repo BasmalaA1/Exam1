@@ -51,7 +51,6 @@ body{
   transform: rotate(180deg);
 }
 
-/* أزرار Sign In و Get Started في الديسكتوب */
 .nav-signin-btn {
   color: #334155;
   background-color: transparent;
@@ -1305,7 +1304,6 @@ body{
   margin: 0;
 }
 
-/* 4 مربعات السوشيال ميديا على اليمين */
 .fon {
   display: flex;
   align-items: center;
@@ -1334,7 +1332,6 @@ body{
   color: #ea580c;
 }
 
-/* السطرين في المنتصف أسفل الخط */
 .sec9 {
   max-width: 1140px;
   margin: 0 auto;
@@ -1377,7 +1374,6 @@ body{
   }
 }
 
-/* ضبط الصفحة بالكامل على مقاس 768px */
 @media (max-width: 768.98px) {
   .transform-main-title{
     font-size: 50px;
