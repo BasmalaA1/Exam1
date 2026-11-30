@@ -1548,7 +1548,6 @@ body{
   }
 
   .hero-section .hero-rotate {
-    position: relative;
     top: 100px !important;
     right: 0 !important;
   }
@@ -1574,5 +1573,54 @@ body{
   }
   .clarity-navbar{
     height: 60px;
+  }
+}
+@media (max-width:320.98px) {
+  .transform-container{
+    width: 120% !important;
+  }
+  .transform-main-title{
+    width: 100%;
+  }
+  #clientsCarousel{
+    width: 100% !important;
+  }
+  .services-all-grid > .col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .frontend-tech-grid > .col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+  .hero-section{
+    width: 100% !important;
+  }
+  .hero-section .hero-img{
+    width: 150% !important;
+    right: -40px !important;
+    margin: auto !important;
+  }
+  .hero-section .hero-img .img-hero{
+    margin: auto !important;
+    width: 120% !important;
+    height: 300% !important;
+    right: 20px !important;
+  }
+  .hero-section .hero-rotate{
+    width: 140% !important;
+    height: 300px !important;
+    top: 70px !important;
+    right: 10px !important;
+  }
+  .hero-section .code {
+    top: 50px;
+    right: -60px;
+  }
+
+  .hero-section .mobile {
+    bottom: -70px;
+    left: -70px;
+    z-index: 2;
   }
 }
